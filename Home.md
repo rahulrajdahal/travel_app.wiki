@@ -1,1 +1,5 @@
-Welcome to the travel_app wiki!
+# Home
+ 
+Welcome to the travel app wiki!
+
+Explore all the travel app has to offer.
